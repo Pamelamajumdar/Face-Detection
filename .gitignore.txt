@@ -1,0 +1,6 @@
+images/
+clean_data/
+model/
+__pycache__/
+*.p
+*.h5
