@@ -53,6 +53,6 @@ The system detects human faces from a live video stream using a **Haar Cascade C
 - Users need to **collect their own face data** and train the model locally.
 
 ##  Author
-**Kumar Hrishav**  
+**Pamela Majumdar**  
 B.Tech in Computer Science and Engineering  
 Dr. B. C. Roy Engineering College
